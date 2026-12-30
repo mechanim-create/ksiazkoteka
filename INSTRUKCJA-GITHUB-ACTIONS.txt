@@ -1,0 +1,13 @@
+INSTRUKCJA — GITHUB PAGES (PWA) + ANDROID APK
+
+1. Utwórz nowe publiczne repozytorium na GitHubie (np. ksiazkoteka).
+2. Wgraj wszystkie pliki z rozpakowanej paczki na gałąź main.
+   UWAGA: Jeśli wgrywasz przez stronę www GitHuba, przeglądarka czasem pomija ukryty folder ".github".
+   Sprawdź w zakładce Code, czy istnieje ".github/workflows/deploy-pages.yml" oraz ".github/workflows/build-apk.yml".
+   Jeśli ich nie ma, utwórz je ręcznie przez Add file -> Create new file i wklej zawartość z plików:
+   - workflow-pages-kopia.txt -> .github/workflows/deploy-pages.yml
+   - workflow-apk-kopia.txt   -> .github/workflows/build-apk.yml
+3. Włącz GitHub Pages: Settings -> Pages -> Build and deployment -> Source: "GitHub Actions".
+4. W zakładce Actions pojawią się oba workflow:
+   - "Publikuj PWA na GitHub Pages (Książkoteka)" -> wygeneruje link HTTPS działający na Androidzie, iOS i PC.
+   - "Buduj APK (Książkoteka)" -> wygeneruje gotowy plik Ksiazkoteka-debug.apk do pobrania w sekcji Artifacts.

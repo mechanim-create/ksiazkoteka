@@ -1,0 +1,11 @@
+{
+  "appId": "pl.ksiazkoteka.app",
+  "appName": "Książkoteka",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#f3ede2"
+  }
+}
